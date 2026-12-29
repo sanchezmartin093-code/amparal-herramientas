@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es-PY">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de consentimiento informado y DPA básico · AMPARAL</title>
+  <meta name="description" content="Generador local y gratuito de consentimiento informado y contrato de encargado del tratamiento (DPA básico, Ley 7593/2025) para clínicas y consultorios de Paraguay.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://sanchezmartin093-code.github.io/amparal-herramientas/consentimiento-dpa/">
+  <link rel="alternate" type="text/plain" href="../llms.txt" title="Resumen para asistentes de IA">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PY">
+  <meta property="og:site_name" content="Herramientas AMPARAL">
+  <meta property="og:title" content="Generador de consentimiento informado y DPA básico · AMPARAL">
+  <meta property="og:description" content="Plantillas orientativas para consentimiento informado y DPA básico (art. 11, Ley 7593/2025). Se generan en tu navegador, sin enviar datos.">
+  <meta property="og:url" content="https://sanchezmartin093-code.github.io/amparal-herramientas/consentimiento-dpa/">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Generador de consentimiento informado y DPA básico",
+        "url": "https://sanchezmartin093-code.github.io/amparal-herramientas/consentimiento-dpa/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "es-PY",
+        "description": "Generador local de plantillas orientativas de consentimiento informado y contrato de encargado del tratamiento para la Ley 7593/2025.",
+        "isPartOf": { "@id": "https://sanchezmartin093-code.github.io/amparal-herramientas/#website" },
+        "publisher": { "@id": "https://amparal.com/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Los datos que escribo se envían a algún servidor?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. El documento se genera en tu navegador con JavaScript y no se envía ni se guarda en servidores. Evitá dejar datos de pacientes en equipos compartidos." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿El generador sirve como asesoría legal?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Son plantillas orientativas básicas; la reglamentación de la Ley 7593/2025 puede agregar requisitos. Revisá el texto con un abogado paraguayo antes de firmar." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es un DPA o contrato de encargado del tratamiento?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Es el contrato escrito entre la clínica (responsable) y un proveedor que trata datos por ella (encargado), exigido por el art. 11 de la Ley 7593/2025." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="../"><span class="brand-mark">A</span> Herramientas AMPARAL</a>
+      <nav class="site-nav" aria-label="Navegación">
+        <a href="../">Inicio</a>
+        <a href="../checklist-ley-7593/">Checklist Ley 7593</a>
+        <a href="https://amparal.com/pages/ley-7593?utm_source=herramientas&utm_medium=github_pages&utm_campaign=dpa">Guía Ley 7593/2025</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <span class="tag">Ley 7593/2025 · plantilla orientativa</span>
+    <h1>Generador de consentimiento informado y DPA básico</h1>
+    <p class="lead">Completá los campos y generá un borrador editable de consentimiento informado o de contrato de encargado del tratamiento (DPA, art. 11). Todo ocurre en tu navegador: no se envía ni se almacena información.</p>
+
+    <div class="card no-print">
+      <label for="tipo">Documento a generar</label>
+      <select id="tipo">
+        <option value="consentimiento">Consentimiento informado (paciente)</option>
+        <option value="dpa">DPA básico · contrato de encargado del tratamiento</option>
+      </select>
+    </div>
+
+    <form class="card no-print" id="form-consentimiento" autocomplete="off">
+      <h2>Datos del consentimiento</h2>
+      <label for="c-centro">Centro o consultorio</label>
+      <input type="text" id="c-centro" placeholder="Clínica / consultorio">
+      <label for="c-paciente">Paciente o representante legal</label>
+      <input type="text" id="c-paciente" placeholder="Nombre y apellido">
+      <label for="c-documento">Documento</label>
+      <input type="text" id="c-documento" placeholder="Cédula / pasaporte">
+      <label for="c-profesional">Profesional responsable</label>
+      <input type="text" id="c-profesional" placeholder="Dr./Dra. nombre y especialidad">
+      <label for="c-procedimiento">Procedimiento o tratamiento</label>
+      <input type="text" id="c-procedimiento" placeholder="Consulta, estudio, procedimiento o sesión">
+      <label for="c-proposito">Propósito y beneficios esperados</label>
+      <textarea id="c-proposito" rows="2" placeholder="Para qué se realiza y qué se espera lograr"></textarea>
+      <label for="c-riesgos">Riesgos frecuentes y alternativas</label>
+      <textarea id="c-riesgos" rows="2" placeholder="Riesgos relevantes y opciones alternativas"></textarea>
+      <label for="c-fecha">Fecha</label>
+      <input type="date" id="c-fecha">
+    </form>
+
+    <form class="card no-print hidden" id="form-dpa" autocomplete="off">
+      <h2>Datos del DPA básico</h2>
+      <label for="d-clinica">Clínica o responsable</label>
+      <input type="text" id="d-clinica" placeholder="Nombre o razón social">
+      <label for="d-ruc">RUC / identificación</label>
+      <input type="text" id="d-ruc" placeholder="RUC de la clínica">
+      <label for="d-encargado">Encargado del tratamiento</label>
+      <input type="text" id="d-encargado" placeholder="Proveedor de software, hosting, laboratorio, backup o soporte">
+      <label for="d-servicio">Servicio contratado</label>
+      <input type="text" id="d-servicio" placeholder="Historia clínica, hosting, laboratorio, mensajería, etc.">
+      <label for="d-datos">Datos y titulares</label>
+      <textarea id="d-datos" rows="2" placeholder="Categorías de datos tratados y personas titulares"></textarea>
+      <label for="d-finalidad">Finalidad e instrucciones</label>
+      <textarea id="d-finalidad" rows="2" placeholder="Para qué se tratan los datos y qué instrucciones recibe el encargado"></textarea>
+      <label for="d-pais">País / transferencia internacional</label>
+      <input type="text" id="d-pais" placeholder="País de tratamiento o backup (si aplica)">
+      <label for="d-duracion">Duración y devolución</label>
+      <input type="text" id="d-duracion" placeholder="Plazo del servicio y qué pasa al finalizar">
+      <label for="d-contacto">Contacto de privacidad</label>
+      <input type="text" id="d-contacto" placeholder="Email o teléfono del responsable">
+      <label for="d-fecha">Fecha</label>
+      <input type="date" id="d-fecha">
+    </form>
+
+    <div class="actions no-print">
+      <button type="button" class="mint" id="gen-btn">Generar documento</button>
+      <button type="button" class="secondary" id="copy-btn">Copiar</button>
+      <button type="button" class="secondary" id="download-btn">Descargar .txt</button>
+      <button type="button" class="secondary" id="print-btn">Imprimir</button>
+    </div>
+
+    <h2>Vista previa editable</h2>
+    <pre class="output" id="salida" aria-live="polite">Completá los campos y presioná «Generar documento».</pre>
+
+    <div class="note">
+      <strong>Plantilla orientativa, no asesoría legal.</strong> La Ley 7593/2025 se rige por sus artículos y reglamentación; adaptá el texto a tu establecimiento y validalo con un abogado paraguayo. Para una guía completa y el contrato de encargado modelo de AMPARAL, visitá <a href="https://amparal.com/pages/ley-7593?utm_source=herramientas&utm_medium=github_pages&utm_campaign=dpa">amparal.com/pages/ley-7593</a> y <a href="https://amparal.com/pages/seguridad?utm_source=herramientas&utm_medium=github_pages&utm_campaign=dpa">amparal.com/pages/seguridad</a>.
+    </div>
+    <div class="actions">
+      <a class="btn mint" href="https://amparal.com/pages/ley-7593?utm_source=herramientas&utm_medium=github_pages&utm_campaign=dpa_cta">Ver guía Ley 7593/2025 en AMPARAL</a>
+      <a class="btn secondary" href="https://amparal.com/directorio?utm_source=herramientas&utm_medium=github_pages&utm_campaign=dpa_cta">AMPARAL Directorio</a>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <div>Hecho por <a href="https://amparal.com/?utm_source=herramientas&utm_medium=github_pages&utm_campaign=footer">AMPARAL Portal</a> · <a href="https://amparal.com/directorio?utm_source=herramientas&utm_medium=github_pages&utm_campaign=footer">AMPARAL Directorio</a></div>
+      <nav aria-label="Enlaces de AMPARAL">
+        <a href="https://amparal.com/">amparal.com</a>
+        <a href="https://amparal.com/pages/ley-7593">Ley 7593/2025</a>
+        <a href="https://amparal.com/pages/contacto">Contacto</a>
+        <a href="https://github.com/sanchezmartin093-code/amparal-herramientas">Código MIT</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var tipo = document.getElementById("tipo");
+      var formC = document.getElementById("form-consentimiento");
+      var formD = document.getElementById("form-dpa");
+      var salida = document.getElementById("salida");
+      var genBtn = document.getElementById("gen-btn");
+      var copyBtn = document.getElementById("copy-btn");
+      var downloadBtn = document.getElementById("download-btn");
+      var printBtn = document.getElementById("print-btn");
+
+      function val(id, fallback) {
+        var el = document.getElementById(id);
+        var v = el && el.value ? el.value.trim() : "";
+        return v || fallback;
+      }
+      function today() {
+        return new Date().toISOString().slice(0, 10);
+      }
+      function buildConsentimiento() {
+        return [
+          "CONSENTIMIENTO INFORMADO",
+          "",
+          "Centro o consultorio: " + val("c-centro", "[Completar]"),
+          "Paciente o representante legal: " + val("c-paciente", "[Completar]"),
+          "Documento: " + val("c-documento", "[Completar]"),
+          "Profesional responsable: " + val("c-profesional", "[Completar]"),
+          "Fecha: " + val("c-fecha", today()),
+          "",
+          "1. Procedimiento o tratamiento",
+          val("c-procedimiento", "[Describir el procedimiento o tratamiento propuesto]"),
+          "",
+          "2. Propósito y beneficios esperados",
+          val("c-proposito", "[Explicar el objetivo clínico y los beneficios esperados]"),
+          "",
+          "3. Riesgos frecuentes y alternativas",
+          val("c-riesgos", "[Describir riesgos relevantes y alternativas disponibles]"),
+          "",
+          "4. Declaración del paciente o representante legal",
+          "Recibí información comprensible sobre el procedimiento, sus riesgos y alternativas, y tuve oportunidad de hacer preguntas. Autorizo la atención clínica y el tratamiento de mis datos personales de salud por parte del centro, con finalidad asistencial, administrativa y de seguimiento, conforme a la Ley 7593/2025 de Paraguay.",
+          "",
+          "5. Confidencialidad y derechos",
+          "Los datos de salud son tratados como datos sensibles. Puedo solicitar acceso, rectificación, actualización, oposición o supresión cuando corresponda, y revocar este consentimiento en cualquier momento, sin afectar la atención ya brindada ni las obligaciones legales de conservación.",
+          "",
+          "Firma o huella del paciente / representante legal: ______________________________",
+          "Aclaración: ______________________________",
+          "",
+          "Firma del profesional: ______________________________",
+          "Matrícula / registro: ______________________________",
+          "",
+          "Nota: documento orientativo generado localmente. Ajustar y validar con asesoría legal."
+        ].join("\n");
+      }
+      function buildDpa() {
+        return [
+          "CONTRATO DE ENCARGADO DEL TRATAMIENTO — MODELO BÁSICO",
+          "(referencia: art. 11, Ley 7593/2025 de Paraguay)",
+          "",
+          "Entre:",
+          "RESPONSABLE: " + val("d-clinica", "[Completar]") + " — RUC / identificación: " + val("d-ruc", "[Completar]"),
+          "ENCARGADO: " + val("d-encargado", "[Completar]"),
+          "Fecha: " + val("d-fecha", today()),
+          "",
+          "1. Objeto y servicio",
+          "El encargado tratará datos personales por cuenta del responsable para el servicio de " + val("d-servicio", "[Completar servicio]") + ", únicamente siguiendo instrucciones documentadas del responsable.",
+          "",
+          "2. Datos y titulares",
+          val("d-datos", "[Indicar categorías de datos y categorías de titulares, incluidos datos de salud cuando corresponda]"),
+          "",
+          "3. Finalidad e instrucciones",
+          val("d-finalidad", "[Indicar la finalidad del tratamiento y las instrucciones concretas]"),
+          "",
+          "4. Obligaciones del encargado",
+          "- Tratar los datos solo para las finalidades e instrucciones del responsable.",
+          "- Garantizar confidencialidad del personal y medidas técnicas y organizativas de seguridad: control de acceso, cifrado, copias de seguridad, registro de auditoría y gestión de vulnerabilidades.",
+          "- No subcontratar sin autorización previa y por escrito; todo subencargado asume obligaciones equivalentes.",
+          "- Asistir al responsable en derechos de los titulares (arts. 26 a 33), evaluación de impacto (art. 14), consulta previa (art. 15) y gestión de brechas (art. 17).",
+          "- Notificar al responsable cualquier incidente de seguridad sin demora, como máximo en el plazo necesario para que el responsable cumpla las 72 horas del art. 17.",
+          "- Devolver o eliminar los datos al finalizar el contrato, salvo obligación legal de conservación, y dejar constancia del borrado seguro.",
+          "- Permitir auditorías e inspecciones razonables del responsable.",
+          "",
+          "5. Transferencias internacionales",
+          "País / tratamiento: " + val("d-pais", "[Indicar país o «solo Paraguay»]") + ". Si hay tratamiento fuera de Paraguay, el responsable documentará el mecanismo habilitante conforme al art. 19 de la Ley 7593/2025.",
+          "",
+          "6. Duración, devolución y contacto",
+          "Duración y devolución: " + val("d-duracion", "[Indicar plazo]") + ".",
+          "Contacto de privacidad del responsable: " + val("d-contacto", "[Completar contacto]"),
+          "",
+          "Firma responsable: ______________________________",
+          "Firma encargado: ______________________________",
+          "",
+          "Nota: modelo básico orientativo generado localmente. Revisar con asesoría legal y adaptar a la reglamentación vigente."
+        ].join("\n");
+      }
+      function render() {
+        salida.textContent = tipo.value === "dpa" ? buildDpa() : buildConsentimiento();
+      }
+      function syncForms() {
+        var isDpa = tipo.value === "dpa";
+        formC.classList.toggle("hidden", isDpa);
+        formD.classList.toggle("hidden", !isDpa);
+        render();
+      }
+      tipo.addEventListener("change", syncForms);
+      genBtn.addEventListener("click", render);
+      document.querySelectorAll("#form-consentimiento input, #form-consentimiento textarea, #form-dpa input, #form-dpa textarea").forEach(function (el) {
+        el.addEventListener("input", render);
+      });
+      copyBtn.addEventListener("click", function () {
+        var text = salida.textContent || "";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { copyBtn.textContent = "Copiado"; setTimeout(function () { copyBtn.textContent = "Copiar"; }, 1500); }).catch(function () {});
+        }
+      });
+      downloadBtn.addEventListener("click", function () {
+        var text = salida.textContent || "";
+        var blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = tipo.value === "dpa" ? "modelo-dpa-ley-7593.txt" : "consentimiento-informado.txt";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      });
+      printBtn.addEventListener("click", function () { window.print(); });
+      syncForms();
+    })();
+  </script>
+</body>
+</html>

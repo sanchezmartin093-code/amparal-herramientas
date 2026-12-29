@@ -1,0 +1,21 @@
+# Herramientas AMPARAL — Ley 7593/2025
+
+> Utilidades gratuitas y open source de AMPARAL para clínicas y consultorios de Paraguay. Se ejecutan en el navegador, sin registro y sin enviar datos.
+
+## Herramientas
+
+- [Checklist interactivo Ley 7593/2025](https://sanchezmartin093-code.github.io/amparal-herramientas/checklist-ley-7593/): 12 puntos operativos con progreso local y referencias de artículos (arts. 5, 9, 10, 11, 14, 16, 17, 18, 19, 20, 26–33 y 27). Incluye versión imprimible. No guarda datos de pacientes.
+- [Generador de consentimiento informado y DPA básico](https://sanchezmartin093-code.github.io/amparal-herramientas/consentimiento-dpa/): plantillas orientativas para consentimiento informado y contrato de encargado del tratamiento (art. 11, Ley 7593/2025). El documento se genera localmente y se puede copiar, descargar o imprimir.
+
+## Aclaración legal
+
+Son plantillas y listas operativas, no asesoría legal. La reglamentación de la Ley 7593/2025 puede agregar requisitos; validar con un abogado paraguayo.
+
+## AMPARAL
+
+- Portal: https://amparal.com/ (AMPARAL Portal)
+- Guía médica pública: https://amparal.com/directorio (AMPARAL Directorio)
+- Ley 7593/2025: https://amparal.com/pages/ley-7593
+- Checklist explicado: https://amparal.com/pages/checklist
+- Seguridad: https://amparal.com/pages/seguridad
+- Código fuente MIT: https://github.com/sanchezmartin093-code/amparal-herramientas
